@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --padding: 2%;
+    --nav-padding: 10px 40px;
+    --padding-2: 0 2%;
+    --light-background: rgb(55, 91, 91);
+}
+
+header {
+    height: auto;
+    background-color: var(--light-background);
+    color: gainsboro;
+}
+
+header span {
+    display: block;
+    padding: var(--padding);
+    text-align: center;
+    font-size: 1.4rem;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 300;
+}
+
+html,
+main {
+    height: 100%;
+    background-color: rgb(248, 248, 248);
+}
+
+h1 {
+    text-align: center;
+    display: block;
+    border-bottom: 2px solid var(--light-background);
+    padding: 1rem 0;
+}
+
+#site-name, #site-purpose, #scenarios, #color-schema, #typography, #wireframe   {
+    margin: 1.5rem;
+}
+
+h2{
+    margin: 0 0 0.5rem -0.5rem;
+    border-bottom: 2px solid var(--light-background);
+    display: inline-block;
+}
+
+.bold {
+    font-weight: 600;
+}
+
+#colors {
+    display: flex;
+    flex-direction: row;
+}
+
+#colors p{
+    border-radius: 8px;
+    outline: 2px solid var(--light-background);
+    padding: 0.75rem;
+    flex-wrap: wrap;
+    max-width: 400px;
+    margin: 0.5rem 0.75rem 0 0;
+    width: 25%;
+}
+
+img {
+    display: block;
+    width: 450px;
+    height: auto;
+}
+
+footer {
+    margin-top: 5px;
+    background-color: darkslategray;
+    padding: var(--padding);
+    text-align: center;
+    color: gainsboro;
+}
+
+#colors #darkslategray{
+    border-top: 40px solid darkslategray;
+}
+
+#colors #gainsboro {
+    border-top: 40px solid gainsboro;
+}
+
+#colors #black{
+    border-top: 40px solid black;
+}
+ 
+#colors #light-background{
+    border-top: 40px solid var(--light-background) ;
+}
+
+#lastModified {
+    color: yellow;
+    padding: 5px;
+}
