@@ -118,6 +118,10 @@ button{
     margin-bottom: 0.65rem;
 }
 
+form p{
+    margin-left: 1rem;
+}
+
 h2{
     display: block;   
     text-align: center;

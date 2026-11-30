@@ -20,17 +20,17 @@
     </header>
     <main>
         <form action="review.html" method="get">
-            <label>Product Name <select name="product" id="product" required>
+            <label>Product Name *<select name="product" id="product" required>
                 <option value="" disabled selected>Select a Product</option>
             </select></label>
-            <label> Rate the Product 1-5 ☆</label>
+            <label> Rate the Product 1-5 *</label>
             <label><input type="radio" name="rating" id="1star" value="1star" required>☆</label>
             <label><input type="radio" name="rating" id="2star" value="2star" required>☆☆</label>
             <label><input type="radio" name="rating" id="3star" value="3star" required>☆☆☆</label>
             <label><input type="radio" name="rating" id="4star" value="4star" required>☆☆☆☆</label>
             <label><input type="radio" name="rating" id="5star" value="5star" required>☆☆☆☆☆</label>
             
-            <label>Date Installed<input type="date" id="date-installed" name="date-installed" required></label>
+            <label>Date Installed *<input type="date" id="date-installed" name="date-installed" required></label>
 
             <label>Which of the following apply to your experience with the product? (Check all that apply)</label>
             <label><input type="checkbox" id="worked-well" name="worked-well" value="worked-well">Performed Expected Function</label>
@@ -43,6 +43,7 @@
             <label>Your Name (Not Required) <input type="text" id="name" name="name"></label>
 
             <button type="submit" value="post-review">Post Your Review!</button>
+            <p>A * indicates a required section</p>
         </form>
     </main>
     <footer>
