@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --padding: 2%;
+    --padding-2: 0 2%;
+    --light-background: rgb(55, 91, 91);
+}
+
+header {
+    height: auto;
+    background-color: var(--light-background);
+    color: gainsboro;
+}
+
+header span {
+    display: block;
+    padding: var(--padding);
+    text-align: center;
+    font-size: 1.4rem;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 300;
+}
+
+html,
+main {
+    height: 100%;
+    background-color: rgb(248, 248, 248);
+}
+
+footer {
+    margin-top: 5px;
+    background-color: darkslategray;
+    padding: var(--padding);
+    text-align: center;
+    color: gainsboro;
+}
+
+#lastModified {
+    color: yellow;
+    padding: 5px;
+}
+
+form {
+    border: 1px solid black;
+    padding: 0.5rem 2%;
+    margin: 1.5rem 1rem;
+    border-radius: 6px;
+}
+
+label, button {
+    display: block;
+}
+
+option {
+    display: inline;
+}
+
+label{
+    margin: 1rem;
+}
+
+select,
+input[type=radio],
+input[type=date],
+input[type=checkbox],
+input[type=text],
+textarea{
+    display: block;
+    padding: 0.75rem;
+    font-size: 1.15rem;
+    width: 100%;
+    max-width: 400px;
+    outline: none;
+    border-radius: 6px;
+    border: thin solid rgb(225 225 225 / alpha);
+}
+
+input[type="radio"]{
+    display: inline;
+    width: auto;
+    margin: 0.5rem 0.5rem 0.5rem;
+}
+
+input[type="checkbox"]{
+    display: inline;
+    width:auto;
+    margin: 0.5rem 0.5rem 0.5rem 0;
+}
+
+input:required {
+    border-right: 8px solid red;
+}
+
+input:required:valid {
+    border-right: 8px solid green;
+}
+
+button{
+    width: 80%;
+    max-width: 400px;
+    height: 3rem;
+    font-size: 1.5rem;
+    background-color: darkslategray;
+    color: gainsboro;
+    border-radius: 6px;
+    border: none;
+    margin-left:1rem;
+    margin-bottom: 0.65rem;
+}
