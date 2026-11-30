@@ -1,0 +1,14 @@
+@media (min-width: 600px){
+    form{
+        margin: 1.5rem 2rem;
+    }
+
+    select,
+    input[type="radio"],
+    input[type="date"],
+    input[type="checkbox"],
+    input[type="text"],
+    textarea, button, label {
+        max-width: 600px;
+    }
+}
