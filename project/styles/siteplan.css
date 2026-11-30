@@ -115,6 +115,10 @@ footer {
     border-top: 40px solid var(--light-background) ;
 }
 
+#colors #background-color {
+    border-top: 40px solid rgb(248, 248, 248);
+}
+
 #lastModified {
     color: yellow;
     padding: 5px;
