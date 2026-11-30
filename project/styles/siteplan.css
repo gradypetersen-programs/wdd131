@@ -71,10 +71,24 @@ h2{
     width: 25%;
 }
 
-img {
-    display: block;
+#images{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#desktop-wireframe {
     width: 450px;
     height: auto;
+}
+
+#mobile-wireframe {
+    height: 352px;
+    width: auto;
+}
+
+figcaption{
+    text-align: center;
 }
 
 footer {
