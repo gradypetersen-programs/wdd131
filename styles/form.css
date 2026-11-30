@@ -16,7 +16,7 @@ header {
     color: gainsboro;
 }
 
-header span {
+header h1 {
     display: block;
     padding: var(--padding);
     text-align: center;
