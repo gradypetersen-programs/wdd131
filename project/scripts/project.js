@@ -8,13 +8,14 @@ const ideaDisplay = document.getElementById("user-ideas") || ""
 if (form) {
     form.addEventListener("submit", (event) => {
         if (!document.getElementById("follow-up")) {
-            CheckRating();
+            checkRating();
             if (document.getElementById("follow-up")){
                 event.preventDefault();
                 return;
             }
         }
-        SaveResponse();
+        saveResponse();
+        event.preventDefault();
     });
 }
 
@@ -26,7 +27,7 @@ navButton.addEventListener('click', () => {
 
 if (ideaDisplay) {
     const savedInfo = JSON.parse(localStorage.getItem("userInfo")) || [];
-    DisplayIdeas(savedInfo);
+    displayIdeas(savedInfo);
 }
 
 const yearContainer = document.getElementById('currentyear');
@@ -36,14 +37,14 @@ const today = new Date();
 let year = today.getFullYear();
 yearContainer.innerText = `\u00A9 ${year}`;
 
-function CheckRating() {
+function checkRating() {
     const rating = document.querySelector("input[name=\"page-experience\"]:checked")
     if (rating && rating.value < 4) {
-        RevealFollowUp();
+        revealFollowUp();
     }
 }
 
-function SaveResponse() {
+function saveResponse() {
     const rating = document.querySelector("input[name=\"page-experience\"]:checked")
     const response = {
         name: document.querySelector("input[name=\"name\"]").value,
@@ -57,7 +58,7 @@ function SaveResponse() {
     localStorage.setItem("userInfo", JSON.stringify(savedInfo))
 }
 
-function RevealFollowUp() {
+function revealFollowUp() {
     const rating = document.querySelector("input[name=\"page-experience\"]:checked")
     const label = document.createElement("label");
     label.id = "follow-up";
@@ -65,7 +66,7 @@ function RevealFollowUp() {
     ratingFieldset.appendChild(label);
 }
 
-function DisplayIdeas(array) {
+function displayIdeas(array) {
     array.forEach(element => {
         const name = document.createElement("p");
         const idea = document.createElement("p");
