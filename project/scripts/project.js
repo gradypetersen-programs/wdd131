@@ -18,17 +18,16 @@ if (form) {
     });
 }
 
-
 navButton.addEventListener('click', () => {
     navList.classList.toggle('show');
     navButton.classList.toggle('open');
+    navButton.setAttribute("aria-expanded", navList.classList.contains("show"));
 });
 
 if (ideaDisplay) {
     const savedInfo = JSON.parse(localStorage.getItem("userInfo")) || [];
     DisplayIdeas(savedInfo);
 }
-
 
 const yearContainer = document.getElementById('currentyear');
 document.getElementById('lastModified').textContent = `Last Modified: ${document.lastModified}`
@@ -59,9 +58,10 @@ function SaveResponse() {
 }
 
 function RevealFollowUp() {
+    const rating = document.querySelector("input[name=\"page-experience\"]:checked")
     const label = document.createElement("label");
     label.id = "follow-up";
-    label.innerHTML = "Please provide some more information about how we can improve: <textarea name=\"improvement\"></textarea>";
+    label.innerHTML = `Please provide some more information about how we can improve and make your ${rating.value}-star rating into 5 stars: <textarea name=\"improvement\"></textarea>`;
     ratingFieldset.appendChild(label);
 }
 

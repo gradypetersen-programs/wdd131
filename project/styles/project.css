@@ -6,8 +6,6 @@
 
 :root {
     --padding: 2%;
-    --nav-padding: 10px 40px;
-    --padding-2: 0 2%;
     --light-background: rgb(55, 91, 91);
 }
 
@@ -29,7 +27,6 @@ header nav {
 }
 
 header nav ul {
-    display: flex;
     justify-content: space-around;
     background-color: darkslategray;
     padding: var(--padding);
@@ -75,10 +72,12 @@ footer {
 #hamburger {
     font-size: 50px;
     margin: 0 1rem;
+    background-color: var(--light-background);
+    border: none;
+    color: gainsboro;
 }
 
 #hamburger::before {
-
     content: "≡";
 }
 
@@ -93,6 +92,7 @@ header nav ul.show {
 nav li {
 padding: 0.75rem;
 }
+
 #hero-img{
     width: 100%;
     height: auto;
@@ -207,7 +207,7 @@ input[type="radio"] {
     width: auto;
 }
 
-button {
+form button {
     display: block;
     padding: 1rem;
     width: 80%;
@@ -218,7 +218,7 @@ button {
     color: gainsboro;
 }
 
-button:hover {
+form button:hover {
     background-color: rgb(66, 104, 104);
     color: rgb(221, 221, 221);
 }
@@ -238,4 +238,9 @@ textarea:required:valid{
 
 #citation-page a {
     color: black;
+    display: block;
+}
+
+#citation-page a:hover {
+    color: blue;
 }
