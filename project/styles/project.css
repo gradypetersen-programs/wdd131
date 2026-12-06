@@ -236,11 +236,16 @@ textarea:required:valid{
     color: yellow;
 }
 
-#citation-page a {
+#citation-page main a{
     color: black;
     display: block;
+    margin: 0.75rem 1.5rem 0;
 }
 
 #citation-page a:hover {
     color: blue;
+}
+
+#citation-page p {
+    margin: 0.75rem 0.75rem 0;
 }

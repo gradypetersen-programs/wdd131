@@ -9,25 +9,50 @@
     <title>Citation Page</title>
     <link rel="stylesheet" href="styles/project.css">
     <link rel="stylesheet" href="styles/project-large.css">
+
+    <script src="scripts/project.js" defer></script>
+
+    <link rel="icon" href="data:,">
 </head>
 
 <body id="citation-page">
-    <p>Webpages with information cited:</p>
-    <a href="https://www.eia.gov/energyexplained/nuclear/">More from the Energy Information
-        Administration</a>
-    <a href="https://www.energy.gov/ne/articles/5-advanced-reactor-designs-watch-2030">More from The U.S.
-        Department of Energy</a>
-    <a href="https://www.endesa.com/en/the-e-face/history/nuclear-energy-inventors">More from Endesa</a>
-    <a href="https://www.nei.org/resources/fact-sheets/lessons-from-1979-accident-at-three-mile-island">More from The
-        Nuclear Energy Institute</a>
+    <header>
+        <span>Nuclear Power: Everything You've Ever Wondered</span>
+        <nav>
+            <button type="button" id="hamburger" aria-label="Open Navigation Menu" aria-expanded="false"></button>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="overview-of-nuclear-power.html">What is Nuclear Power?</a></li>
+                <li><a href="history.html">The History</a></li>
+                <li><a href="future.html">What's Next?</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Works Cited</h1>
+        <p>Webpages with information cited:</p>
+        <a href="https://www.eia.gov/energyexplained/nuclear/">More from the Energy Information
+            Administration</a>
+        <a href="https://www.energy.gov/ne/articles/5-advanced-reactor-designs-watch-2030">More from The U.S.
+            Department of Energy</a>
+        <a href="https://www.endesa.com/en/the-e-face/history/nuclear-energy-inventors">More from Endesa</a>
+        <a href="https://www.nei.org/resources/fact-sheets/lessons-from-1979-accident-at-three-mile-island">More from The
+            Nuclear Energy Institute</a>
 
-    <p>Image Sources:</p>
-    <a href="https://pixabay.com/photos/energy-nuclear-power-plant-grohnde-4030427/">Hero Image</a>
-    <a href="https://pixabay.com/photos/nuclear-power-plant-nuclear-reactor-261119/">History image from index.html</a>
-    <a href="https://www.pexels.com/photo/the-large-hadron-collider-at-geneva-switzerland-6855582/">Large Hadron Collider Image</a>
-    <a href="https://en.wikipedia.org/wiki/File:HEUraniumC.jpg">Uranium image</a>
-    <a href="https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work">Reactor Diagram</a>
-    <a href="https://openstax.org/books/college-physics-2e/pages/23-5-electric-generators">Generator Diagram</a>
+        <p>Image Sources:</p>
+        <a href="https://pixabay.com/photos/energy-nuclear-power-plant-grohnde-4030427/">Hero Image</a>
+        <a href="https://pixabay.com/photos/nuclear-power-plant-nuclear-reactor-261119/">History image from index.html</a>
+        <a href="https://www.pexels.com/photo/the-large-hadron-collider-at-geneva-switzerland-6855582/">Large Hadron Collider Image</a>
+        <a href="https://en.wikipedia.org/wiki/File:HEUraniumC.jpg">Uranium image</a>
+        <a href="https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work">Reactor Diagram</a>
+        <a href="https://openstax.org/books/college-physics-2e/pages/23-5-electric-generators">Generator Diagram</a>
+    </main>
+    <footer>
+        <p>
+            <span id="currentyear"></span> Grady Petersen | The United States of America |
+        </p>
+        <p id="lastModified">placeholder</p>
+    </footer>
 </body>
 
 </html>
