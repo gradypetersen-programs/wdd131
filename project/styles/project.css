@@ -114,6 +114,8 @@ padding: 0.75rem;
 h2{
     margin: 1rem;
     font-weight: 400;
+    text-align: center;
+    border-bottom: 2px solid var(--light-background);
 }
 
 .link {
@@ -124,25 +126,108 @@ h2{
     margin: 0.75rem auto;
 }
 
-.card img {
+section img {
+    display: block;
     width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    box-shadow: 5px 6px 8px 3px rgb(155 155 155);
 }
 
 .card {
     display: flex;
     flex-direction: column;
+    align-items: center;
 }
 
-h2 {
-    display: inline-block;
-    text-align: center;
-    border-bottom: 2px solid var(--light-background);
-}
-
-.card p {
+section p, main a {
     margin: 0.75rem 1.5rem;
 }
 
 #old {
     order: 1;
+}
+
+h1 {
+    text-align: center;
+    margin: 0.75rem;
+}
+
+.citation {
+    color: black;
+    font-size: 0.75rem;
+}
+
+a.citation {
+    display: block;
+}
+
+a.citation:hover {
+    color: blue;
+}
+
+fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0 auto;
+    padding: 0.75rem;
+    width: 80%;
+    border-radius: 8px;
+}
+
+legend {
+    padding: 0 0.5rem;
+    width: fit-content;
+}
+
+label {
+    display: block;
+}
+
+input, textarea {
+    display: block;
+    width: 80%;
+    max-width: 400px;
+    height: 2rem;
+    font-size: 1.3rem;
+    border-radius: 8px;
+    padding-left: 4px;
+}
+
+textarea {
+    min-height: 5rem;
+}
+
+input[type="radio"] {
+    display: inline-block;
+    margin-top: 0;
+    margin: 0 0.5rem; 
+    height: auto;
+    width: auto;
+}
+
+button {
+    display: block;
+    padding: 1rem;
+    width: 80%;
+    margin: 0.5rem auto;
+    border-radius: 8px;
+    border: none;
+    background-color: var(--light-background);
+    color: gainsboro;
+}
+
+button:hover {
+    background-color: rgb(66, 104, 104);
+    color: rgb(221, 221, 221);
+}
+
+input:required, textarea:required {
+    border-left: 10px solid red ;
+}
+
+input:required:valid,
+textarea:required:valid{
+    border-left: 10px solid var(--light-background);
 }
