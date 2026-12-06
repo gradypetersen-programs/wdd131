@@ -231,3 +231,11 @@ input:required:valid,
 textarea:required:valid{
     border-left: 10px solid var(--light-background);
 }
+
+.source-page:hover {
+    color: yellow;
+}
+
+#citation-page a {
+    color: black;
+}
