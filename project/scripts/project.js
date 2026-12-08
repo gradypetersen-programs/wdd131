@@ -16,6 +16,10 @@ if (form) {
         }
         saveResponse();
         event.preventDefault();
+        setTimeout(() => {
+            form.submit();
+        }, 3000);
+        confirmSubmission();
     });
 }
 
@@ -76,4 +80,10 @@ function displayIdeas(array) {
         ideaDisplay.appendChild(name);
         ideaDisplay.appendChild(idea);
     });
+}
+
+function confirmSubmission() {
+    const confirmationMessage = document.createElement("p");
+    confirmationMessage.textContent = "Idea shared successfully";
+    form.appendChild(confirmationMessage);
 }

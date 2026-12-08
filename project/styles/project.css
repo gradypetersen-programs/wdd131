@@ -249,3 +249,9 @@ textarea:required:valid{
 #citation-page p {
     margin: 0.75rem 0.75rem 0;
 }
+
+form p {
+    display: block;
+    text-align: center;
+    padding-top: 0.5rem;
+}
